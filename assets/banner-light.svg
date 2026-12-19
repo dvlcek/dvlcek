@@ -1,19 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
 <title id="title">Daniel Vlcek — Building the next version of your business</title>
 <desc id="desc">Custom software, connected business systems, and practical AI automation. Vienna, Europe.</desc>
+<style>
+  .flow{stroke-dasharray:5 9;animation:flow 9s linear infinite}
+  .flow2{stroke-dasharray:4 10;animation:flow 13s linear infinite reverse}
+  .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-in-out infinite}
+  .pulse2{transform-box:fill-box;transform-origin:center;animation:pulse 5.5s ease-in-out -2s infinite}
+  .drift{animation:drift 11s ease-in-out infinite alternate}
+  .sheen{animation:sheen 14s ease-in-out infinite alternate}
+  @keyframes flow{to{stroke-dashoffset:-140}}
+  @keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.72}}
+  @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-7px,5px)}}
+  @keyframes sheen{from{transform:translateX(-260px);opacity:.05}to{transform:translateX(260px);opacity:.13}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+  <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#101010" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#101010" stop-opacity=".55"/>
+    <stop offset="1" stop-color="#101010" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="36" y="33" width="1128" height="294" rx="8"/></clipPath>
+  <path id="p1" d="M920 146H1010L1050 106H1124"/>
+  <path id="p2" d="M932 206H986L1034 254H1134"/>
+  <path id="p3" d="M960 304H1035L1080 256H1138"/>
+</defs>
 <rect width="1200" height="360" fill="#F7F7F5"/>
 <g stroke="#101010" stroke-width="1" opacity=".06"><path d="M0 72H1200M0 144H1200M0 216H1200M0 288H1200"/><path d="M80 0V360M200 0V360M320 0V360M440 0V360M560 0V360M680 0V360M800 0V360M920 0V360M1040 0V360M1160 0V360"/></g>
+<g clip-path="url(#clip)"><rect class="sheen" x="430" y="33" width="340" height="294" fill="url(#sheenGrad)"/></g>
 <rect x="36" y="33" width="1128" height="294" rx="8" fill="none" stroke="#101010" stroke-opacity=".16"/>
-<g transform="translate(890 56)" fill="none" stroke="#101010" stroke-width="2">
-<path d="M30 90H120L160 50H234"/><path d="M42 150H96L144 198H244"/><path d="M70 248H145L190 200H248"/>
-<circle cx="30" cy="90" r="8" fill="#F7F7F5"/><circle cx="234" cy="50" r="8" fill="#101010"/>
-<circle cx="42" cy="150" r="8" fill="#101010"/><circle cx="244" cy="198" r="8" fill="#F7F7F5"/>
-<circle cx="70" cy="248" r="8" fill="#F7F7F5"/><circle cx="248" cy="200" r="8" fill="#101010"/>
-<circle cx="145" cy="198" r="22" fill="#F7F7F5"/></g>
+<g class="drift" fill="none" stroke="#101010" stroke-width="2">
+<path class="flow" d="M920 146H1010L1050 106H1124"/>
+<path class="flow2" d="M932 206H986L1034 254H1134"/>
+<path class="flow" d="M960 304H1035L1080 256H1138"/>
+<circle class="pulse" cx="920" cy="146" r="8" fill="#F7F7F5"/>
+<circle class="pulse2" cx="1124" cy="106" r="8" fill="#101010"/>
+<circle class="pulse2" cx="932" cy="206" r="8" fill="#101010"/>
+<circle class="pulse" cx="1134" cy="254" r="8" fill="#F7F7F5"/>
+<circle class="pulse" cx="960" cy="304" r="8" fill="#F7F7F5"/>
+<circle class="pulse2" cx="1138" cy="256" r="8" fill="#101010"/>
+<circle cx="1035" cy="254" r="22" fill="#F7F7F5"/>
+<circle class="pulse" cx="1035" cy="254" r="5" fill="#101010" stroke="none"/>
+</g>
+<circle r="4" fill="#101010" opacity=".85"><animateMotion dur="7s" repeatCount="indefinite" path="M920 146H1010L1050 106H1124"/></circle>
+<circle r="3.5" fill="#101010" opacity=".6"><animateMotion dur="9s" begin="-3s" repeatCount="indefinite" path="M932 206H986L1034 254H1134"/></circle>
+<circle r="3.5" fill="#101010" opacity=".6"><animateMotion dur="8s" begin="-5s" repeatCount="indefinite" path="M960 304H1035L1080 256H1138"/></circle>
 <text x="78" y="86" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5" fill="#252525">VLKO  /  SOFTWARE &amp; SYSTEMS</text>
 <text x="76" y="160" font-family="Arial, Helvetica, sans-serif" font-size="59" font-weight="700" letter-spacing="-2.8" fill="#101010">Daniel Vlcek</text>
 <text x="78" y="205" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="-.5" fill="#252525">Building the next version of your business.</text>
-<path d="M78 231H480" stroke="#121212" stroke-width="2"/>
+<path d="M78 231H480" stroke="#101010" stroke-width="2"/>
 <text x="78" y="270" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#5A5A5A">Custom software  ·  Connected systems  ·  AI automation</text>
 <text x="78" y="302" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.5" fill="#5A5A5A">VIENNA  /  EUROPE</text>
 </svg>

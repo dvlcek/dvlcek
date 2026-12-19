@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" role="img" aria-label="Connected systems divider">
+<style>.f{stroke-dasharray:4 10;animation:flow 10s linear infinite}@keyframes flow{to{stroke-dashoffset:-140}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<line class="f" x1="0" y1="12" x2="1200" y2="12" stroke="#F0F0EE" stroke-opacity=".28" stroke-width="1.5"/>
+<circle cx="600" cy="12" r="4" fill="#F0F0EE"><animate attributeName="opacity" values="1;.45;1" dur="4s" repeatCount="indefinite"/></circle>
+<circle r="3" fill="#F0F0EE" opacity=".7"><animateMotion dur="12s" repeatCount="indefinite" path="M0 12H1200"/></circle>
+</svg>

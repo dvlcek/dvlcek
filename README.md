@@ -70,7 +70,11 @@ Technology follows the project. These are the tools I actively build with, not a
 
 I build practical developer tools and test emerging AI workflows. Current interests: agentic systems, developer experience, interoperable business software, and applied AI. For builders and hackathon teams, I enjoy turning an early concept into a usable prototype with a clear path to a real product.
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 <div align="center">
 
