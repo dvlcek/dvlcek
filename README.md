@@ -12,13 +12,19 @@
 
 Business & Digital Transformation Partner — Vienna, Austria
 
-[Website](https://danielvlko.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/danielvlko/) &nbsp;·&nbsp; [Email](mailto:daniel@danielvlko.com)
+<a href="https://danielvlko.com"><img src="assets/btn-website.svg" height="40" alt="Website"></a>&nbsp;<a href="https://www.linkedin.com/in/danielvlko/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;<a href="mailto:daniel@danielvlko.com"><img src="assets/btn-email.svg" height="40" alt="Email"></a>
 
 </div>
 
 ---
 
-## Building the next version of your business
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-01-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-01-light.svg">
+  <img src="assets/h-01-light.svg" width="100%" alt="01 about">
+</picture>
+
+### Building the next version of your business
 
 I build custom software and connected systems that help businesses work better: web and mobile applications, internal platforms, client portals, APIs, integrations, and AI-powered workflows.
 
@@ -26,7 +32,17 @@ Businesses rarely need more disconnected tools. They need software that fits how
 
 My work sits between **business strategy and hands-on engineering**: from understanding a process, to designing the system behind it, to shipping and improving it.
 
-## What I build
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/impact-light.svg">
+  <img src="assets/impact-light.svg" width="100%" alt="5 years in IT, self-employed since 2023, Vienna working across Europe, two pillars software and automation">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-02-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-02-light.svg">
+  <img src="assets/h-02-light.svg" width="100%" alt="02 what I build">
+</picture>
 
 | Custom software & digital products | Automation & intelligent systems |
 | :--- | :--- |
@@ -35,7 +51,11 @@ My work sits between **business strategy and hands-on engineering**: from unders
 | Mobile applications where they earn their place | AI assistants, document and data workflows |
 | Dashboards, booking, invoicing, and subscriptions | Human-supervised agents and MCP tooling |
 
-## Selected work
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-03-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-03-light.svg">
+  <img src="assets/h-03-light.svg" width="100%" alt="03 selected work">
+</picture>
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
@@ -47,7 +67,11 @@ My work sits between **business strategy and hands-on engineering**: from unders
 
 <sub>Private work is described at a high level only. Source code, customer information, and unannounced details remain private. Planned features are not presented as shipped.</sub>
 
-## How I approach a problem
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-04-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-04-light.svg">
+  <img src="assets/h-04-light.svg" width="100%" alt="04 approach">
+</picture>
 
 ```text
 Understand the workflow  →  Design the right system  →  Build, connect, automate  →  Measure and improve
@@ -57,12 +81,22 @@ The first question is not "what website do you need?" It is **what is slowing th
 
 What I care about: simple interfaces, reliable integrations, maintainable architecture, security, and measurable business value. AI belongs where it improves the workflow — not because it is fashionable.
 
-## Engineering
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-05-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/h-05-light.svg">
+  <img src="assets/h-05-light.svg" width="100%" alt="05 engineering">
+</picture>
 
 **Product:** TypeScript, JavaScript, Python, React, Next.js, Node.js
 **Systems:** PostgreSQL, REST APIs, webhooks, authentication and permissions, background jobs
 **Automation & AI:** n8n, OpenAI / Claude / Gemini APIs, MCP, structured outputs, tool calling
 **Delivery:** GitHub, Vercel, Stripe, logging, testing, deployment
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="TypeScript Python React Next.js Node.js PostgreSQL n8n MCP Stripe Vercel">
+</picture>
 
 Technology follows the project. These are the tools I actively build with, not a checklist for its own sake.
 
